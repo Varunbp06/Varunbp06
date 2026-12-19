@@ -2,7 +2,7 @@
 
 # Varun B P
 
-**Software Engineer | AI & Data Science | ERPNext & Frappe | Python | AI Agents**
+**Software Engineer at CRE Spacez India | ERPNext, Frappe, WordPress & Web Management | Agentic AI & Prompt Engineering | Python**
 
 Bengaluru, Karnataka, India
 
@@ -14,23 +14,26 @@ Bengaluru, Karnataka, India
 
 ## About
 
-I'm a Software Engineer at **CRE Spacez**, working with **ERPNext and Frappe**. I hold a B.E. in **Artificial Intelligence & Data Science** from Visvesvaraya Technological University (VTU), 2026.
+I'm a Software Engineer at **CRE Spacez India** in Bengaluru, where my work focuses on **ERPNext, Frappe, WordPress and web management**. I hold a B.E. in **Artificial Intelligence & Data Science** from Visvesvaraya Technological University (VTU), 2026.
 
-I have hands-on project experience across Python, JavaScript, SQL and full-stack development. My current interests are workflow automation, AI agents, agentic AI and prompt engineering.
+I use Python, JavaScript and SQL for development. Alongside my role, I'm interested in **Agentic AI, Prompt Engineering and Generative AI**, and I explore them through personal projects and self-learning.
 
 ## Experience
 
-**Software Engineer — CRE Spacez**<br>
+**Software Engineer — CRE Spacez India**<br>
 Dec 2026 – Present · Bengaluru, Karnataka, India
 
-- Working with ERPNext and Frappe.
+- Working with ERPNext and Frappe on ERP development.
+- Working with WordPress for website development, content updates and web management.
+- Using Python, JavaScript and SQL for development tasks.
+- Personal interest: exploring Agentic AI, Prompt Engineering and automation through projects and self-learning.
 
 ## Skills & interests
 
+- **ERP & web (current role):** ERPNext, Frappe Framework, WordPress, Web Management
 - **Languages:** Python, JavaScript, SQL
-- **Web:** HTML, CSS, React, Next.js, FastAPI
-- **ERP:** ERPNext, Frappe Framework
-- **AI interests:** AI agents, agentic AI, prompt engineering, LLM applications
+- **Web & backend:** HTML, CSS, React, Next.js, FastAPI
+- **AI interests (personal projects):** Agentic AI, Prompt Engineering, Generative AI, AI agents, LLM applications, RAG
 - **Tools:** Git, GitHub, Docker, Postman, VS Code
 
 ## Featured projects
